@@ -53,10 +53,10 @@ jobs:
         working-directory: frontend
     steps:
       - uses: actions/checkout@v4
-      # pnpm version comes from "packageManager" in frontend/package.json
+      # any pnpm 12.x; no exact pin, so local pnpm never tries to download a version
       - uses: pnpm/action-setup@v4
         with:
-          package_json_file: frontend/package.json
+          version: 12
       - uses: actions/setup-node@v4
         with:
           node-version: 24

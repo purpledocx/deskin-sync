@@ -41,8 +41,7 @@ frontend-lint:
       - .cache/pnpm-store
   before_script:
     - cd frontend
-    # corepack installs the pnpm version pinned in "packageManager" (package.json)
-    - corepack enable
+    - npm install -g pnpm@12
     - pnpm config set store-dir "$CI_PROJECT_DIR/.cache/pnpm-store"
     - pnpm install --frozen-lockfile
   script:

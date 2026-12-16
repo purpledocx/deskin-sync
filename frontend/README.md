@@ -72,7 +72,7 @@ The frontend is a single-page application built with React 19 and Vite. It talks
 | HTTP | Native `fetch`, wrapped in `src/api/client.js` |
 | State | React component state (`useState` / `useEffect`); no global state library. The session is derived from the JWT in `localStorage`. |
 | Linting / formatting | ESLint 10 (flat config with `eslint-plugin-react-hooks` and `eslint-plugin-react-refresh`), Prettier 3 |
-| Package manager | pnpm 12 (pinned via `packageManager` in `package.json`, `pnpm-lock.yaml`) |
+| Package manager | pnpm 12 (any 12.x, `pnpm-lock.yaml`) |
 | Language | JavaScript (JSX) |
 
 ## Project structure
@@ -129,7 +129,7 @@ Behaviour worth knowing:
 ## Prerequisites
 
 - **Node.js** 20.19+, 22.13+ or 24+ — the range that satisfies every `engines` field in the dependencies (Vite 8 needs `^20.19.0 || >=22.12.0`, ESLint 10 needs `^20.19.0 || ^22.13.0 || >=24`).
-- **pnpm** 12 — run `corepack enable` to get the version pinned in `package.json`, or install it separately.
+- **pnpm** 12 (any 12.x), e.g. `npm install -g pnpm@12`.
 - A running **[backend API](../backend/README.md)** on port 8000 with a migrated (and preferably seeded) database.
 
 ## Getting started
